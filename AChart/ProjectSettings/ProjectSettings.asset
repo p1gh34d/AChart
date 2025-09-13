@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  companyName: p1gh34d
+  productName: AChart
+  defaultScreenOrientation: 3 # LandscapeLeft
+  AndroidMinSdkVersion: 24
+  AndroidTargetSDKVersion: 34
+  androidUseCustomKeystore: 0
+  bundleVersion: 0.1.0
+  applicationIdentifier:
+    Android: com.p1gh34d.achart
+  scriptingBackend:
+    Android: 1
+  managedStrippingLevel: 1
+  useOnDemandResources: 0
+  bundleVersionCode: 1
+  fullscreenMode: 1

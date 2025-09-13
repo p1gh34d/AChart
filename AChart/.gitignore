@@ -1,0 +1,43 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Visual Studio
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.suo
+*.tmp
+*.pidb
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Unity cache
+/.gradle/
+/.idea/
+.gradle/
+.gradle/**
+.gradle/*
+
+# Android
+*.apk
+*.aab
+*.keystore
+**/gradleTemplate.properties
+**/launcherTemplate.gradle
+**/mainTemplate.gradle
+**/baseProjectTemplate.gradle
+
+# OS files
+.DS_Store
+Thumbs.db
